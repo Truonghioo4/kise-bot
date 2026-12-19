@@ -94,7 +94,7 @@ Under each frame, in its own ``` block:
 
 - No emoji, no characters outside the icon table inside frames.
 - Do not write `ascii.md` or `WIRE.md` into an app repo; `$KD` is not in git, do not commit it.
-- Do not send drawings to the BA or anyone else, no Slack, no Workspace.
+- Do not send drawings to the BA or anyone else, no external chat, no GitHub comment.
 - Do not treat the ASCII as code or a dev spec.
 
 ## Check before presenting
